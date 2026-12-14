@@ -70,23 +70,3 @@ doit être égale à Q2.
 docker compose -f docker-compose.1w.yml down
 ```
 
-## Mettre le travail sur GitHub
-
-Sur GitHub, créer un dépôt public nommé `spark-wikimedia`, sans ajouter
-de README, de licence ou de `.gitignore` à cette étape. Puis, depuis ce
-dossier dans PowerShell :
-
-```powershell
-git init
-git branch -M main
-git add .gitignore README.md jobs/pages_fr.py docker-compose.1w.yml telecharger.py resultats/RAPPORT.md resultats/resultats-20261101.txt resultats/topviews-20261101.json
-git commit -m "Realiser le TP Spark Wikimedia avec quatre jobs RDD"
-git remote add origin https://github.com/Klima42/spark-wikimedia.git
-git push -u origin main
-```
-
-Les données de plus de 1 Go et les journaux bruts restent exclus du dépôt.
-Le Compose original fait référence à des configurations de supervision absentes ;
-le fichier `docker-compose.1w.yml` publié suffit pour reproduire le TP.
-L'URL à remettre une fois l'envoi réussi sera
-`https://github.com/Klima42/spark-wikimedia`.
